@@ -1,0 +1,11 @@
+title: cold start
+description: Notes, ideas, and things I'm learning.
+url: "https://jaredio.github.io"
+baseurl: ""
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
